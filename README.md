@@ -18,11 +18,6 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shefa-sarraj&show_icons=true&hide_border=true&bg_color=1B2A4A&title_color=EFE6DF&text_color=D9CCC4&icon_color=9FB0D0" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shefa-sarraj&layout=compact&hide_border=true&bg_color=1B2A4A&title_color=EFE6DF&text_color=D9CCC4" alt="Top languages" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/shefa-al-sarraj-5930b83a6/">
     <img src="https://img.shields.io/badge/Let's%20work%20together-LinkedIn-1B2A4A?style=for-the-badge&logo=linkedin&logoColor=EFE6DF&labelColor=681228" alt="Let's work together on LinkedIn" />
   </a>
